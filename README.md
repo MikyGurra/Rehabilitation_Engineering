@@ -16,6 +16,6 @@ The final report details the pipeline. The project involved processing signals f
 * **Software**: **MATLAB** (R2025a)
 * **Pre-processing**: Bandpass filtering (20-400 Hz), Notch filter (50 Hz), and signal rectification.
 * **Feature Extraction**: Time-Domain parameters (MAV, WL, SSC).
-* **Classification**: **K-Nearest Neighbors (KNN)** with Euclidean distance and 5-fold Cross-Validation.
+* **Classification**: **K-Nearest Neighbors (KNN)** with cityblock distance, 8 neighbors and 5-fold Cross-Validation.
 
 **Experimental Setup**: Analysis performed on 12 specific hand/wrist motor tasks to simulate myoelectric prosthetic control.
